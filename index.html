@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+<style>
+body{
+    font-family: Arial;
+    text-align:center;
+    background:#ffe6f0;
+    padding:40px;
+}
+button{
+    padding:12px 22px;
+    font-size:18px;
+    margin:10px;
+    background:#ff4d88;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+#loveArea{
+    margin-top:20px;
+    font-size:18px;
+    color:#cc0066;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Hey Dahlel 💘</h1>
+<h2>Will you be my Valentine?</h2>
+
+<button onclick="yes()">YES 💖</button>
+<button onclick="no()">NO 😤</button>
+
+<div id="loveArea"></div>
+
+<script>
+function no(){
+    alert("You are mine babes 😤 This answer is not possible!");
+}
+
+function yes(){
+    alert("I love you baby dahlel hmr fagunwaa hmr puchu hmr ❤️");
+
+    let text = "";
+    for(let i=0;i<1000;i++){
+        text += "I love you ❤️ ";
+    }
+
+    document.getElementById("loveArea").innerText = text;
+}
+</script>
+
+</body>
+</html>
